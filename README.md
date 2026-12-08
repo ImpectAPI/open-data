@@ -126,10 +126,33 @@ open-data/
 
 For detailed information on data structure and format, please refer to [`Documentation.pdf`](https://github.com/ImpectAPI/open-data/tree/main/Documentation.pdf).
 
-## Licensing & Attribution
+## Using the Data
 
-- By using this data you agree to our terms and conditions. See [`LICENSE.pdf`](https://github.com/ImpectAPI/open-data/tree/main/LICENSE.pdf) for the full terms and conditions.
-- If you use this data in your research or projects, please credit **Impect** as the data provider and use our logo from the [`img`](https://github.com/ImpectAPI/open-data/tree/main/img) folder.
+The data is free to use for **non-commercial research, teaching and personal analysis**. By accessing the data, you agree to our Terms of Use in [`LICENSE.pdf`](https://github.com/ImpectAPI/open-data/tree/main/LICENSE.pdf). They apply to all versions of the open data, are the complete agreement, and need no registration. This section is a summary; the Terms of Use are binding.
+
+**You may:**
+
+- Download the data and store copies, including in private cloud storage and backups.
+- Clean, transform and combine the data and keep the derived tables privately.
+- Train, validate and evaluate your own statistical and machine-learning models, and keep the model parameters.
+- Process the data with third-party tools and AI services, as long as the service does not get the right to use the data for its own purposes (e.g. to train its models).
+- Let collaborators, supervisors or auditors work with the data on your behalf.
+- Use the data in teaching. Participants download the data themselves from this repository.
+- Publish aggregated results such as statistics, visualisations, findings and model evaluations, crediting IMPECT (see below).
+
+**You may not:**
+
+- Redistribute, publish, sell or share the data, or derived tables from which individual events can be reconstructed.
+- Use the data, derived data or models trained on it for any commercial purpose. **This includes sports betting of any kind, including personal betting.** IMPECT does not grant commercial licences for the open data.
+- Use the data to replicate or reverse engineer IMPECT's proprietary metrics and models, such as Packing, Expected Goals or Expected Passes. Building and evaluating your own models is fine.
+
+**Attribution:** credit **IMPECT** as the data source in anything you publish and use our logo from the [`img`](https://github.com/ImpectAPI/open-data/tree/main/img) folder.
+
+**If access is revoked:** IMPECT can revoke access at any time. You must then delete the data and all derived data, including model parameters. Results you have already published can stay online.
+
+**Personal data:** the data contains personal data of players. You are responsible for processing it in line with the GDPR and other data protection laws.
+
+**No individual permissions:** we do not issue individual permissions, confirmations or exceptions, and we cannot provide additional data, other formats or API access. If your use is covered by the points above, you do not need to ask us.
 
 ## Share Your Work!
 
@@ -147,7 +170,7 @@ We welcome contributions to improve data accessibility and documentation! Feel f
 
 ## Contact
 
-For any inquiries regarding this dataset, please reach out to:
+For questions about the dataset that the [Terms of Use](#using-the-data) and [`Documentation.pdf`](https://github.com/ImpectAPI/open-data/tree/main/Documentation.pdf) do not answer, please reach out to:
 - **Impect Website**: [www.impect.com](https://www.impect.com)
 - **Email**: [thomas.walentin@impect.com](mailto:thomas.walentin@impect.com)
 - **Email**: [florian.schmitt@impect.com](mailto:florian.schmitt@impect.com)
