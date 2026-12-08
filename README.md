@@ -22,33 +22,15 @@ This repository provides open-access football event data from **Impect**, a lead
 
 ## Data Versions
 
-| Version | Where | Notes |
-|---------|-------|-------|
-| **v2.0** | [`v2`](https://github.com/ImpectAPI/open-data/tree/v2) branch, tag [`v2.0`](https://github.com/ImpectAPI/open-data/releases/tag/v2.0) | All matches recalculated, new event IDs, additional fields. |
-| **v1.0** | `main` branch, tag [`v1.0`](https://github.com/ImpectAPI/open-data/releases/tag/v1.0) | Initial release. |
+| Version | Tag | Notes |
+|---------|-----|-------|
+| **v2.0** (current) | [`v2.0`](https://github.com/ImpectAPI/open-data/releases/tag/v2.0) | All matches recalculated, new event IDs, additional fields, new Terms of Use. |
+| **v1.0** | [`v1.0`](https://github.com/ImpectAPI/open-data/releases/tag/v1.0) | Initial release. |
 
-v2.0 will become the default on `main` once a kloppy release supports it. See [`CHANGELOG.md`](CHANGELOG.md) for all changes, including breaking ones.
-
-To work with v2.0 now, clone the `v2` branch:
+The `main` branch always holds the current version. See [`CHANGELOG.md`](CHANGELOG.md) for all changes, including breaking ones. To keep working with an earlier version, check out its tag:
 
 ```sh
-git clone --branch v2 https://github.com/ImpectAPI/open-data.git
-```
-
-With kloppy, load v2.0 with `impect.load()` from the `v2` branch, since `impect.load_open_data()` reads from `main`. This requires a kloppy version that includes [PySport/kloppy#666](https://github.com/PySport/kloppy/pull/666):
-
-```python
-from kloppy import impect
-
-base_url = "https://raw.githubusercontent.com/ImpectAPI/open-data/v2/data"
-match_id = 122840
-
-events = impect.load(
-    event_data=f"{base_url}/events/events_{match_id}.json",
-    lineup_data=f"{base_url}/lineups/lineups_{match_id}.json",
-    squads_data=f"{base_url}/squads/squads_743.json",
-    players_data=f"{base_url}/players/players_743.json",
-)
+git clone --branch v1.0 https://github.com/ImpectAPI/open-data.git
 ```
 
 ## How to Use the Data
@@ -80,8 +62,10 @@ To get started with the open dataset simply,
  
 1. **Install Kloppy**
    ```sh
-   pip install kloppy>=3.18.0
+   pip install "kloppy @ git+https://github.com/PySport/kloppy.git"
    ```
+
+   Data v2.0 requires a kloppy version that includes [PySport/kloppy#666](https://github.com/PySport/kloppy/pull/666). Until that fix is part of a kloppy release, install kloppy from GitHub as shown above. kloppy 3.19.1 and earlier fail to load v2.0.
    
 2. **Load the data**
    ```python

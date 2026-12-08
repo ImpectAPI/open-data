@@ -2,11 +2,11 @@
 
 All notable changes to the IMPECT open dataset are documented here. Each version is available as a [GitHub release](https://github.com/ImpectAPI/open-data/releases) and git tag, so analyses can be pinned to a specific version of the data.
 
-## v2.0 (2026-11-24)
+## v2.0 (2026-12-08)
 
-All 306 matches of the Bundesliga 2023/24 were recalculated with the current IMPECT data pipeline. Results computed on v1.0 will not reproduce exactly on v2.0.
+All 306 matches of the Bundesliga 2023/24 were recalculated with the current IMPECT data pipeline. Results computed on v1.0 will not reproduce exactly on v2.0. The Terms of Use were rewritten at the same time.
 
-> **Note:** v2.0 currently lives on the [`v2`](https://github.com/ImpectAPI/open-data/tree/v2) branch. `main` and `kloppy.impect.load_open_data()` still serve v1.0 until a kloppy release that supports the v2.0 data is available ([PySport/kloppy#666](https://github.com/PySport/kloppy/pull/666)).
+> **kloppy:** loading v2.0 requires a kloppy version that includes [PySport/kloppy#666](https://github.com/PySport/kloppy/pull/666). Until it is released, install kloppy from GitHub: `pip install "kloppy @ git+https://github.com/PySport/kloppy.git"`. kloppy 3.19.1 and earlier fail on v2.0.
 
 ### Breaking changes
 
@@ -15,6 +15,7 @@ All 306 matches of the Bundesliga 2023/24 were recalculated with the current IMP
 
 ### Changed
 
+- **Terms of Use:** [`LICENSE.pdf`](LICENSE.pdf) was rewritten. It now spells out what is permitted (storage, derived data, own models, publishing aggregated results, teaching), excludes betting explicitly as commercial use, and requires deleting the data and all derived data when access is revoked. See [Using the Data](README.md#using-the-data) for a summary.
 - **Events:** event attributes were recalculated, e.g. `sequenceIndex`, set piece assignments, `action`/`actionType` and end locations of some events.
 - **Event KPIs:** values were recalculated. The following KPIs are now included on event level: `SHOT_XG_FROM_PASSES` (1693), `SHOT_CREATING_ACTIONS` (1694), `PRE_ASSISTS` (1715), `SHOT_ASSISTS` (1780), `EXPECTED_SHOT_ASSISTS` (1781), `EXPECTED_GOAL_ASSISTS` (1782), `EXPECTED_PASSES` (1783).
 - **Player KPIs:** match aggregates were recalculated accordingly.
